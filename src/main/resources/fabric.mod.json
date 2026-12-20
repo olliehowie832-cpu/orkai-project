@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "vexium",
+  "version": "${version}",
+  "name": "VEXIUM Client",
+  "description": "VEXIUM CLIENT - a premium Minecraft client: dark purple theme, HUD modules, click GUI and Discord integration.",
+  "authors": [ "vexium" ],
+  "contact": {
+    "homepage": "https://orkai.eu",
+    "sources": "https://orkai.eu",
+    "issues": "https://discord.gg/MMpXmNZT7T"
+  },
+  "license": "MIT",
+  "icon": "assets/vexium/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "eu.orkai.vexium.VexiumClient" ]
+  },
+  "mixins": [ "vexium.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
